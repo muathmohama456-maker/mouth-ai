@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">mouth AI</string>
+    <string name="tile_label">تحدث مع mouth AI</string>
+    <string name="widget_label">مساعد mouth AI الصوتي</string>
+    <string name="accessibility_service_label">mouth AI - التحكم المتقدم بالشاشة</string>
+    <string name="accessibility_service_description">يسمح لمساعد mouth AI الصوتي بتنفيذ أوامر التحكم السريع بالجهاز مثل: رجوع، الصفحة الرئيسية، نزّل الإشعارات، لقطة شاشة، قفل الشاشة، والتمرير للأعلى أو الأسفل بناءً على أمرك الصوتي فقط.</string>
+</resources>

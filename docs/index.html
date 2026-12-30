@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mouth AI — المساعد الصوتي العربي للتحكم الحقيقي بأندرويد</title>
+  <meta name="description" content="حمّل تطبيق mouth AI لأندرويد مباشرة من جوجل كروم. احكي بصوتك وتحكم بالتلفون فعلياً: منبهات، مؤقتات، الفلاش، الصوت، السطوع، فتح التطبيقات، مكالمات، واتساب، ولقطات شاشة." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" id="nav-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5.3-3a5.3 5.3 0 0 1-10.6 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-1.7Z"/>
+          </svg>
+        </span>
+        <span>mouth AI</span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#features">المميزات</a>
+        <a href="#commands">أمثلة الأوامر</a>
+        <a href="#install">طريقة التثبيت</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm" href="mouth-ai.apk" download id="nav-download-btn">
+        تحميل APK
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>احكي بصوتك، وتلفونك ينفّذ فوراً</h1>
+          <p class="hero-lead">
+            <strong>mouth AI</strong> مساعد صوتي عربي مصمّم خصيصاً لأندرويد — يشتغل بلهجتك العامية والفصحى، ويتحكم فعلياً بجهازك: يعيّن منبّه أو مؤقت، يشغّل الفلاش، يضبط الصوت والسطوع، يفتح أي تطبيق، يتصل ويبعث واتساب، وياخذ لقطة شاشة.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mouth-ai.apk" download id="hero-download-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+              </svg>
+              حمّل التطبيق مباشرة (APK)
+            </a>
+            <a class="btn btn-secondary" href="#install" id="hero-install-link">
+              كيف أثبّته من كروم؟
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>الإصدار 1.0.0</span>
+            <span>أندرويد 8.0 فأحدث</span>
+            <span>بدون متجر Google Play</span>
+            <span>مجاني وبدون اشتراك</span>
+          </div>
+        </div>
+
+        <aside class="phone-frame" aria-label="معاينة تفاعلية لتطبيق mouth AI">
+          <div class="phone-notch"></div>
+          <div class="phone-top">
+            <div>
+              <strong>mouth AI</strong>
+              <div class="phone-sub">معاينة تفاعلية</div>
+            </div>
+            <span class="phone-sub">أندرويد</span>
+          </div>
+
+          <div class="orb-wrap">
+            <button type="button" class="demo-orb" id="demo-orb" aria-label="اضغط وجرّب أمر صوتي">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5.3-3a5.3 5.3 0 0 1-10.6 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-1.7Z"/>
+              </svg>
+            </button>
+            <div class="demo-status" id="demo-status">اضغط المايك أو اختر أمر لتجرّبه</div>
+          </div>
+
+          <div class="demo-chat" id="demo-chat">
+            <div class="bubble bubble-bot">أهلاً! جرّب تضغط على أحد الأوامر بالأسفل وشوف كيف بردّ عليك.</div>
+          </div>
+
+          <div class="demo-chips">
+            <button type="button" class="chip" data-cmd="كم الساعة؟">كم الساعة؟</button>
+            <button type="button" class="chip" data-cmd="عيّن وقت 5 دقايق">عيّن وقت 5 دقايق</button>
+            <button type="button" class="chip" data-cmd="شغّل الفلاش">شغّل الفلاش</button>
+            <button type="button" class="chip" data-cmd="كم البطارية؟">كم البطارية؟</button>
+            <button type="button" class="chip" data-cmd="حط الموبايل صامت">صامت</button>
+            <button type="button" class="chip" data-cmd="لقطة شاشة">لقطة شاشة</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>تحكم حقيقي بالجهاز — مش مجرد دردشة</h2>
+          <p>كل أمر مربوط مباشرة بأدوات نظام أندرويد عشان ينفّذ فعلياً بأقل من ثانية.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>المنبّهات والمؤقّتات والوقت</h3>
+            <p>اسأله «كم الساعة؟» يجاوبك بصوت عربي واضح، أو قل له «عيّن وقت 5 دقايق» أو «صحّيني الساعة 7 ونص الصبح» ويضبط منبّه النظام الرسمي.</p>
+            <span class="feature-tag">يعمل على ساعة النظام</span>
+          </article>
+
+          <article class="feature-card">
+            <h3>الفلاش والصوت والسطوع والرنين</h3>
+            <p>تشغيل وإطفاء الفلاش الفوري، رفع وخفض الصوت أو تحديد نسبة معينة، ضبط السطوع، والتبديل بين الصامت والهزّاز والعادي.</p>
+            <span class="feature-tag">تحكم عتادي مباشر</span>
+          </article>
+
+          <article class="feature-card">
+            <h3>فتح أي تطبيق مثبّت</h3>
+            <p>يفهم أسماء التطبيقات بالعربي والإنجليزي (يوتيوب، واتساب، كاميرا، خرائط، إعدادات) ويبحث تلقائياً بكل تطبيقات جهازك.</p>
+            <span class="feature-tag">اكتشاف تلقائي للتطبيقات</span>
+          </article>
+
+          <article class="feature-card">
+            <h3>المكالمات وواتساب والرسائل</h3>
+            <p>اتصل برقم أو باسم جهة اتصال، جهّز رسائل واتساب وSMS بصوتك، وافتح البحث في جوجل أو يوتيوب أو الملاحة في الخرائط.</p>
+            <span class="feature-tag">دعم جهات الاتصال</span>
+          </article>
+
+          <article class="feature-card">
+            <h3>التحكم المتقدم بالشاشة</h3>
+            <p>بعد تفعيل صلاحية تسهيلات الاستخدام الاختيارية: ارجع للخلف، الصفحة الرئيسية، نزّل الإشعارات، خذ لقطة شاشة، اقفل الشاشة، ومرّر لفوق أو لتحت.</p>
+            <span class="feature-tag">زر وصول سريع + ويدجت</span>
+          </article>
+
+          <article class="feature-card">
+            <h3>الملاحظات والحساب والذكاء الاصطناعي</h3>
+            <p>احفظ ملاحظاتك الصوتية واحسب بسرعة محلياً بدون تكلفة، مع خيار إضافة مفتاح Gemini API من الإعدادات لإجابات ذكاء اصطناعي مفتوحة.</p>
+            <span class="feature-tag">يشتغل بدون مفتاح مدفوع</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="commands">
+      <div class="container">
+        <div class="section-head">
+          <h2>جرّب تقول له هيك</h2>
+          <p>يفهم اللهجة الأردنية والشامية، المصرية، الخليجية، والفصحى.</p>
+        </div>
+
+        <div class="commands-grid">
+          <div class="cmd-row">
+            <span class="cmd-phrase">«كم الساعة؟» / «شو التاريخ اليوم؟»</span>
+            <span class="cmd-effect">يجاوبك بالصوت والكتابة</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd-phrase">«عيّن وقت 10 دقايق»</span>
+            <span class="cmd-effect">يشغّل مؤقّت النظام</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd-phrase">«صحّيني عالسبعة ونص الصبح»</span>
+            <span class="cmd-effect">يضبط المنبّه تلقائياً</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd-phrase">«شغّل الفلاش» / «طفّي الفلاش»</span>
+            <span class="cmd-effect">تحكم فوري بكشاف الهاتف</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd-phrase">«خلّي الصوت 50 بالمية»</span>
+            <span class="cmd-effect">يضبط مستوى صوت الوسائط</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd-phrase">«حط الموبايل صامت»</span>
+            <span class="cmd-effect">تبديل وضع الرنين</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd-phrase">«كم البطارية؟»</span>
+            <span class="cmd-effect">يقرأ نسبة الشحن وحالته</span>
+          </div>
+          <div class="cmd-row">
+            <span class="cmd-phrase">«خذ لقطة شاشة» / «اقفل الشاشة»</span>
+            <span class="cmd-effect">عبر التحكم المتقدم</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="install">
+      <div class="container">
+        <div class="section-head">
+          <h2>طريقة التنزيل والتثبيت من جوجل كروم</h2>
+          <p>ثلاث خطوات بسيطة والتطبيق بصير جاهز على تلفونك.</p>
+        </div>
+
+        <ol class="steps-list">
+          <li class="step-card">
+            <div class="step-num">1</div>
+            <h3>حمّل ملف APK</h3>
+            <p>اضغط على زر «حمّل التطبيق مباشرة (APK)» من متصفح جوجل كروم، وإذا طلع تنبيه التحميل اضغط <strong>تنزيل على أي حال</strong>.</p>
+          </li>
+          <li class="step-card">
+            <div class="step-num">2</div>
+            <h3>اسمح بالتثبيت من كروم</h3>
+            <p>افتح الملف بعد التحميل. إذا طلب أندرويد السماح بتثبيت تطبيقات غير معروفة، ادخل الإعدادات وفعّل السماح لجوجل كروم ثم اضغط <strong>تثبيت</strong>.</p>
+          </li>
+          <li class="step-card">
+            <div class="step-num">3</div>
+            <h3>فعّل الصلاحيات واستمتع</h3>
+            <p>أول ما تفتح «mouth AI»، اسمح بالميكروفون، واختيارياً فعّل «التحكم المتقدم بالشاشة» من الإعدادات للتحكم بالرجوع والهوم والسكرين شوت والقفل.</p>
+          </li>
+        </ol>
+
+        <div class="note-box">
+          <strong>ملاحظة:</strong> التطبيق مخصّص لأجهزة أندرويد فقط (8.0 فأحدث) لأن نظام آيفون يمنع تثبيت التطبيقات من خارج App Store والتحكم بإعدادات النظام.
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="download-box">
+          <div>
+            <h2>جاهز تحوّل تلفونك لمساعد صوتي ذكي؟</h2>
+            <p>نزّل تطبيق mouth AI الآن، وضيفه للويدجت أو الشريط السريع عشان تحكي معه بأي لحظة.</p>
+          </div>
+          <a class="btn btn-primary" href="mouth-ai.apk" download id="footer-download-btn">
+            تحميل mouth-ai.apk
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>mouth AI — مساعد صوتي عربي لأندرويد</span>
+      <span>الإصدار 1.0.0 • يعمل محلياً دون إرسال بياناتك</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

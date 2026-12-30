@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer acoustic ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23a31,31 0,1 1,-0.01 0"
+        android:strokeWidth="3.5"
+        android:strokeColor="#00D2A8"
+        android:strokeAlpha="0.55" />
+    <!-- Sound wave bars flanking a clean microphone capsule -->
+    <path
+        android:fillColor="#00D2A8"
+        android:pathData="M54,34c-4.97,0 -9,4.03 -9,9v12c0,4.97 4.03,9 9,9s9,-4.03 9,-9V43c0,-4.97 -4.03,-9 -9,-9z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M37,54c0,9.39 7.61,17 17,17s17,-7.61 17,-17"
+        android:strokeWidth="4.2"
+        android:strokeColor="#E6FFF8"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,71v9M46,80h16"
+        android:strokeWidth="4.2"
+        android:strokeColor="#E6FFF8"
+        android:strokeLineCap="round" />
+    <!-- Subtle side sound pulses -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,46v12M79,46v12"
+        android:strokeWidth="3.2"
+        android:strokeColor="#00F0C2"
+        android:strokeLineCap="round" />
+</vector>
